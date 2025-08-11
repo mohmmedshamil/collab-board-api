@@ -1,0 +1,7 @@
+{
+    "watch": ["server.ts", "routes", "src"],
+    "ext": "ts",
+    "ignore": ["dist"],
+    "exec": "tsx server.ts"
+  }
+  
